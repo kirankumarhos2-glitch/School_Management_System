@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap');
+
+body {
+ margin: 0;
+    color: rgba(0, 0, 0, 0.87);
+    font-family: Open Sans, sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.5;
+    background-color: rgb(0 0 0 / 17%);
+}
+
+.main-content {
+  transition: margin-left 0.3s ease;
+}
+
+a.active > li {
+  background: rgba(255,255,255,0.2) !important;
+}
+
+.search-box {
+  display: flex;
+}
+#123{
+  background: rgb(61, 59, 59) !important;
+}
+
+@media (max-width: 600px) {
+  .search-box {
+    display: none !important;
+  }
+
+  .main-content {
+    padding: 72px 16px 16px !important;
+  }
+}

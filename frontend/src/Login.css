@@ -1,0 +1,132 @@
+/* login page background and layout */
+.loginMainDiv {
+  background-image: url('images/backimg.png');
+  width: 100vw;
+  height: 100dvh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px; /* 🆕 added for small screen breathing */
+}
+
+/* login box with glass effect */
+.LoginBox {
+  width: 80%;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  border-radius: 26px;
+  background-color: rgba(234, 246, 255, 0.55);
+  padding: 1rem;
+  animation: fadeIn 0.5s ease-in; /* 🆕 animation */
+}
+
+/* fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* form wrapper */
+.formDiv {
+  width: 80%;
+}
+
+/* input wrapper */
+.inpfil {
+  border: 1px solid #CBD5E0;
+  border-radius: 12px;
+  background-color: white;
+  height: 55px;
+  padding: 3px 9px;
+  position: relative;
+}
+
+/* text inputs */
+.inputFields {
+  border: none;
+  outline: none;
+  color: #4A5568;
+  height: 50px;
+  width: 93%;
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+}
+
+/* 🆕 focus style */
+.inputFields:focus {
+  background-color: #f0f0ff;
+}
+
+/* label styling */
+.formlabel {
+  font-size: 16px;
+  color: #353D4A;
+  font-weight: 500;
+  margin-top: 24px;
+  font-family: "Inter", sans-serif;
+}
+
+/* submit button */
+.formSubmitBtn {
+  border: none;
+  outline: none;
+  background-color: #8B69F8;
+  color: white;
+  text-align: center;
+  padding: 11px 14px;
+  font-size: 18px;
+  font-weight: 500;
+  width: 100%;
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+}
+
+/* 🆕 hover effect */
+.formSubmitBtn:hover {
+  background-color: #764df0;
+  cursor: pointer;
+}
+
+/* password eye icon */
+.eyeicon {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-left: 1px solid #ccc;
+  padding-left: 10px;
+}
+
+/* forgot password link */
+.forgpass {
+  color: #422C89;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Inter", sans-serif;
+}
+
+/* login side image */
+.mainimg {
+  width: 85%;
+  height: auto;
+  max-height: 350px; /* 🆕 prevent vertical overflow */
+}
+
+/* responsive tweaks */
+@media only screen and (max-width: 628px) {
+  .LoginBox {
+    width: 100%;
+  }
+
+  .formDiv {
+    width: 100%;
+  }
+}

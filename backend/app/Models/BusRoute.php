@@ -1,0 +1,23 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class BusRoute extends Model
+{
+    use HasFactory;
+
+    protected $table = 'routes';
+
+    protected $fillable = [
+        'name',
+    ];
+
+    public function route()
+{
+    return $this->belongsTo(BusRoute::class, 'name', 'id');
+}
+
+}
