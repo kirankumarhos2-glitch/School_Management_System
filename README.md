@@ -54,10 +54,10 @@ A Full-Stack Student Management System developed using Laravel (PHP) and React, 
 ![Dashboard](screenshots/dashboard.png)
 
 ### Student Management
-![Students](screenshots/dashboard1.png)
+![Students](screenshots/dashboard-1.png)
 
 ### Transport Management
-![Transport](screenshots/transport.png)
+![Transport](screenshots/transport-system.png)
 
 ### Fees Management
 ![Fees](screenshots/fees.png)
